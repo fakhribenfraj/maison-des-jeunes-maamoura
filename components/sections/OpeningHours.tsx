@@ -1,21 +1,26 @@
 "use client";
 
-import { weeklySchedule, isClubOpen } from "@/lib/data/opening-hours";
-import { Clock, MapPin, Phone } from "lucide-react";
+import { weeklySchedule, isClubOpen, getCurrentDayName, getCurrentTimeString } from "@/lib/data/opening-hours";
+import { Clock, MapPin, Phone, Calendar } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export function OpeningHours() {
   const [isOpen, setIsOpen] = useState(false);
+  const [currentTime, setCurrentTime] = useState("");
 
   useEffect(() => {
     setIsOpen(isClubOpen());
+    setCurrentTime(getCurrentTimeString());
 
     const interval = setInterval(() => {
       setIsOpen(isClubOpen());
+      setCurrentTime(getCurrentTimeString());
     }, 60000);
 
     return () => clearInterval(interval);
   }, []);
+
+  const currentDay = getCurrentDayName();
 
   return (
     <section className="bg-[#0D2E4E] py-12 md:py-16 lg:py-20 text-white">
@@ -34,6 +39,14 @@ export function OpeningHours() {
             <div className="flex items-center justify-center gap-3 mb-4">
               <Clock className="h-6 w-6" />
               <span className="text-xl font-semibold">État actuel</span>
+            </div>
+
+            {/* Current Day & Time */}
+            <div className="flex items-center justify-center gap-2 mb-6 text-white/80">
+              <Calendar className="h-5 w-5" />
+              <span className="text-lg">
+                {currentDay}, {currentTime}
+              </span>
             </div>
 
             <div className="text-center">
@@ -95,13 +108,22 @@ export function OpeningHours() {
                       {day.dayAr}
                     </span>
                   </div>
-                  <span
-                    className={`font-medium ${
-                      day.isOpen ? "text-green-400" : "text-red-400"
-                    }`}
-                  >
-                    {day.isOpen ? day.hours : "Fermé"}
-                  </span>
+                  <div className="text-right">
+                    {day.isOpen ? (
+                      <div className="flex flex-col items-end gap-1">
+                        <span className="text-green-400 text-sm font-medium">
+                          {day.morningHours}
+                        </span>
+                        {day.eveningHours && (
+                          <span className="text-green-400 text-sm font-medium">
+                            {day.eveningHours}
+                          </span>
+                        )}
+                      </div>
+                    ) : (
+                      <span className="text-red-400 font-medium">Fermé</span>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
