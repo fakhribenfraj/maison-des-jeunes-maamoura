@@ -21,7 +21,7 @@ export function RegistrationCTA() {
           <div className="relative flex flex-col items-center text-center space-y-6 md:space-y-8">
             {/* Main CTA */}
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-              Rejoins un club aujourd'hui
+              Rejoins un club aujourd&apos;hui
             </h2>
             <p
               lang="ar"
@@ -33,8 +33,8 @@ export function RegistrationCTA() {
 
             {/* Subtext */}
             <p className="text-base md:text-lg text-white/70 max-w-lg">
-              Rejoins plus de 200 jeunes qui s'epanouissent chaque semaine dans
-              nos clubs. Inscriptions ouvertes toute l'annee !
+              Rejoins plus de 200 jeunes qui s&apos;epanouissent chaque semaine
+              dans nos clubs. Inscriptions ouvertes toute l&apos;annee !
             </p>
 
             {/* CTA Buttons Row */}
@@ -45,7 +45,7 @@ export function RegistrationCTA() {
                 className="rounded-full bg-[#F7941D] hover:bg-[#F7941D]/90 text-white px-8 py-6 text-lg font-bold"
               >
                 <Link href="/contact">
-                  S'inscrire maintenant
+                  S&apos;inscrire maintenant
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
@@ -53,7 +53,7 @@ export function RegistrationCTA() {
                 asChild
                 variant="outline"
                 size="lg"
-                className="rounded-full border-white/30 text-white hover:bg-white/10 px-8 py-6 text-lg"
+                className="rounded-full border-white/30 hover:bg-white/10 px-8 py-6 text-lg text-[#0D2E4E]/80"
               >
                 <a href="tel:+216000000000">
                   <Phone className="mr-2 h-5 w-5" />
