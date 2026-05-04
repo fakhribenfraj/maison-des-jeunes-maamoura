@@ -29,7 +29,8 @@ const upcomingEvents: Event[] = [
     location: "Salle principale",
     category: "Atelier",
     categoryColor: "bg-[#F7941D]",
-    description: "Decouvrez les traditions du Ramadan a travers des activities culturelles.",
+    description:
+      "Decouvrez les traditions du Ramadan a travers des activities culturelles.",
     descriptionAr: "اكتشف تقاليد месяц ramadan من خلال الانشطة الثقافية.",
   },
   {
@@ -83,7 +84,7 @@ function EventCard({ event }: { event: Event }) {
       <CardContent className="p-5 space-y-4">
         {/* Title */}
         <div>
-          <h3 className="text-lg font-bold text-[#0D2E4E]">{event.title}</h3>
+          <h3 className="text-lg font-bold text-brand-navy">{event.title}</h3>
           <p lang="ar" dir="rtl" className="text-sm text-muted-foreground mt-1">
             {event.titleAr}
           </p>
@@ -121,7 +122,8 @@ export function UpcomingEvents() {
     if (!container) return;
 
     const cardWidth = 320 + 24;
-    const scrollAmount = direction === "left" ? -(cardWidth + 24) : cardWidth + 24;
+    const scrollAmount =
+      direction === "left" ? -(cardWidth + 24) : cardWidth + 24;
 
     container.scrollBy({ left: scrollAmount, behavior: "smooth" });
   };
@@ -131,13 +133,17 @@ export function UpcomingEvents() {
       <div className="site-container">
         {/* Header */}
         <div className="mb-8 md:mb-10 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
             Evenements a venir
           </h2>
           <p className="mt-3 text-lg text-muted-foreground">
             Ne manquez rien de nos prochaines activities
           </p>
-          <p lang="ar" dir="rtl" className="mt-1 text-base text-muted-foreground">
+          <p
+            lang="ar"
+            dir="rtl"
+            className="mt-1 text-base text-muted-foreground"
+          >
             لا تفوت انشطتنا القادمة
           </p>
         </div>
@@ -149,14 +155,14 @@ export function UpcomingEvents() {
             onClick={() => scroll("left")}
             className="absolute left-0 top-1/2 z-10 -translate-y-1/2 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-white shadow-xl transition-all hover:scale-110 hover:shadow-2xl hidden md:flex"
           >
-            <ChevronLeft className="h-5 w-5 md:h-6 md:w-6 text-[#0D2E4E]" />
+            <ChevronLeft className="h-5 w-5 md:h-6 md:w-6 text-brand-navy" />
           </button>
 
           <button
             onClick={() => scroll("right")}
             className="absolute right-0 top-1/2 z-10 -translate-y-1/2 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full bg-white shadow-xl transition-all hover:scale-110 hover:shadow-2xl hidden md:flex"
           >
-            <ChevronRight className="h-5 w-5 md:h-6 md:w-6 text-[#0D2E4E]" />
+            <ChevronRight className="h-5 w-5 md:h-6 md:w-6 text-brand-navy" />
           </button>
 
           {/* Scroll Container */}

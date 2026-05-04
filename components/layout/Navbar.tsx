@@ -37,7 +37,7 @@ export function Navbar() {
           <div className="hidden lg:block">
             <span
               lang="ar"
-              className="block text-sm font-semibold text-[#0D2E4E]"
+              className="block text-sm font-semibold text-brand-navy"
               dir="rtl"
             >
               دار الشباب المعمورة
@@ -95,7 +95,7 @@ export function Navbar() {
                     className="object-cover"
                   />
                 </div>
-                <span className="font-semibold text-[#0D2E4E]">
+                <span className="font-semibold text-brand-navy">
                   Maison des Jeunes
                 </span>
               </Link>

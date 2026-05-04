@@ -6,9 +6,9 @@ import { Phone, ArrowRight, Clock } from "lucide-react";
 
 export function RegistrationCTA() {
   return (
-    <section className="bg-[#0D2E4E] py-12 md:py-16 lg:py-20">
+    <section className="bg-brand-navy py-12 md:py-16 lg:py-20">
       <div className="site-container">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0D2E4E] via-[#1E90D4] to-[#0D2E4E] p-8 md:p-12 lg:p-16">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-navy via-[#1E90D4] to-brand-navy p-8 md:p-12 lg:p-16">
           {/* Background Decorations */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className="absolute -left-20 -top-20 h-40 w-40 rounded-full bg-white/5" />
@@ -53,7 +53,7 @@ export function RegistrationCTA() {
                 asChild
                 variant="outline"
                 size="lg"
-                className="rounded-full border-white/30 hover:bg-white/10 px-8 py-6 text-lg text-[#0D2E4E]/80"
+                className="rounded-full border-white/30 hover:bg-white/10 px-8 py-6 text-lg text-brand-navy/80"
               >
                 <a href="tel:+216000000000">
                   <Phone className="mr-2 h-5 w-5" />

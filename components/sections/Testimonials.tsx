@@ -40,8 +40,7 @@ const testimonials: Testimonial[] = [
     id: "parent-1",
     quote:
       "Enfin un endroit sur pour nos enfants avec de vraies activites constructives. Mon fils s'est epanoui ici.",
-    quoteAr:
-      "اخيرا مكان امن لاطفالنا مع انشطة بناء حقيقية. ابني ازدهر هنا.",
+    quoteAr: "اخيرا مكان امن لاطفالنا مع انشطة بناء حقيقية. ابني ازدهر هنا.",
     author: "Mohamed (pere de Youssef)",
     role: "Parent",
     roleAr: "ولي امر",
@@ -79,7 +78,9 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
             {testimonial.author.charAt(0).toUpperCase()}
           </div>
           <div>
-            <p className="font-semibold text-[#0D2E4E]">{testimonial.author}</p>
+            <p className="font-semibold text-brand-navy">
+              {testimonial.author}
+            </p>
             <p className="text-sm text-muted-foreground">{testimonial.role}</p>
           </div>
         </div>
@@ -94,13 +95,17 @@ export function Testimonials() {
       <div className="site-container">
         {/* Header */}
         <div className="mb-10 md:mb-12 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
             Temoignages
           </h2>
           <p className="mt-3 text-lg text-muted-foreground">
             Ce que disent nos membres et leurs parents
           </p>
-          <p lang="ar" dir="rtl" className="mt-1 text-base text-muted-foreground">
+          <p
+            lang="ar"
+            dir="rtl"
+            className="mt-1 text-base text-muted-foreground"
+          >
             ما يقوله اعضائنا واولياء امورهم
           </p>
         </div>

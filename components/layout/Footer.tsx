@@ -4,13 +4,13 @@ import { Phone, MapPin, Building2 } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer className="bg-[#0D2E4E] text-white">
+    <footer className="bg-brand-navy text-white">
       <div className="site-container py-10 md:py-12 lg:py-14">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {/* Brand Column */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="relative h-11 w-11 overflow-hidden rounded-full bg-white">
+              <div className="relative h-11 w-11 overflow-hidden rounded-full">
                 <Image
                   src="/logo.png"
                   alt="Logo Maison des Jeunes Maamoura"
@@ -66,7 +66,11 @@ export function Footer() {
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
                 aria-label="Facebook"
               >
-                <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <svg
+                  className="h-5 w-5"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                 </svg>
               </a>
@@ -77,7 +81,13 @@ export function Footer() {
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
                 aria-label="Instagram"
               >
-                <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                <svg
+                  className="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                >
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
@@ -96,7 +106,9 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-2 text-sm text-white/40">
             <Building2 className="h-4 w-4" />
-            <span className="text-center md:text-left">Sous tutelle du Ministere de la Jeunesse et des Sports</span>
+            <span className="text-center md:text-left">
+              Sous tutelle du Ministere de la Jeunesse et des Sports
+            </span>
           </div>
         </div>
       </div>

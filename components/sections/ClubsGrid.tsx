@@ -2,14 +2,16 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { clubs, getClubColorHex, type Club, type ClubColor } from "@/lib/data/clubs";
+import {
+  clubs,
+  getClubColorHex,
+  type Club,
+  type ClubColor,
+} from "@/lib/data/clubs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import {
-  ToggleGroup,
-  ToggleGroupItem,
-} from "@/components/ui/toggle-group";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import {
   HoverCard,
   HoverCardContent,
@@ -43,7 +45,9 @@ const iconMap: Record<string, keyof typeof LucideIcons> = {
 };
 
 function ClubCard({ club }: { club: Club }) {
-  const IconComponent = LucideIcons[iconMap[club.icon] as keyof typeof LucideIcons] as React.ComponentType<{ className?: string }>;
+  const IconComponent = LucideIcons[
+    iconMap[club.icon] as keyof typeof LucideIcons
+  ] as React.ComponentType<{ className?: string }>;
   const colorHex = getClubColorHex(club.color);
 
   return (
@@ -65,12 +69,8 @@ function ClubCard({ club }: { club: Club }) {
 
             {/* Name */}
             <div>
-              <h3 className="font-semibold text-[#0D2E4E]">{club.name}</h3>
-              <p
-                lang="ar"
-                dir="rtl"
-                className="text-sm text-muted-foreground"
-              >
+              <h3 className="font-semibold text-brand-navy">{club.name}</h3>
+              <p lang="ar" dir="rtl" className="text-sm text-muted-foreground">
                 {club.nameAr}
               </p>
             </div>
@@ -98,7 +98,7 @@ function ClubCard({ club }: { club: Club }) {
       </HoverCardTrigger>
       <HoverCardContent className="w-80">
         <div className="space-y-3">
-          <h4 className="font-semibold text-[#0D2E4E]">{club.name}</h4>
+          <h4 className="font-semibold text-brand-navy">{club.name}</h4>
           <p className="text-sm text-muted-foreground">{club.description}</p>
           <div className="grid grid-cols-2 gap-2 text-sm">
             <div>
@@ -137,7 +137,7 @@ export function ClubsGrid() {
         return club.fee !== null;
       case "weekend":
         return club.days.some((d) =>
-          ["Vendredi", "Samedi", "Dimanche"].includes(d)
+          ["Vendredi", "Samedi", "Dimanche"].includes(d),
         );
       default:
         return true;
@@ -150,7 +150,7 @@ export function ClubsGrid() {
         {/* Header */}
         <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div>
-            <h2 className="text-3xl font-bold text-[#0D2E4E]">Nos Clubs</h2>
+            <h2 className="text-3xl font-bold text-brand-navy">Nos Clubs</h2>
             <p className="mt-1 text-muted-foreground">
               Decouvrez nos 10 clubs pour tous les ages et interesses
             </p>

@@ -16,7 +16,7 @@ export function Hero() {
           setIsVisible(true);
         }
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     if (heroRef.current) {
@@ -29,14 +29,29 @@ export function Hero() {
   return (
     <section
       ref={heroRef}
-      className="relative overflow-hidden bg-gradient-to-br from-[#0D2E4E] via-[#1a3a5c] to-[#0D2E4E] py-16 md:py-24 lg:py-32"
+      className="relative overflow-hidden bg-gradient-to-br from-brand-navy via-[#1a3a5c] to-brand-navy py-16 md:py-24 lg:py-32"
     >
       {/* Geometric Background Pattern */}
       <div className="absolute inset-0 opacity-10">
-        <svg className="h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <svg
+          className="h-full w-full"
+          viewBox="0 0 100 100"
+          preserveAspectRatio="none"
+        >
           <defs>
-            <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
-              <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" strokeWidth="0.5" className="text-[#1E90D4]" />
+            <pattern
+              id="grid"
+              width="10"
+              height="10"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M 10 0 L 0 0 0 10"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="0.5"
+                className="text-[#1E90D4]"
+              />
             </pattern>
           </defs>
           <rect width="100" height="100" fill="url(#grid)" />
@@ -45,8 +60,14 @@ export function Hero() {
 
       {/* Floating Orbs */}
       <div className="absolute top-20 right-10 h-64 w-64 rounded-full bg-[#1E90D4]/20 blur-3xl animate-pulse" />
-      <div className="absolute bottom-10 left-20 h-48 w-48 rounded-full bg-[#4CB848]/15 blur-3xl animate-pulse" style={{ animationDelay: "1s" }} />
-      <div className="absolute top-1/2 left-1/3 h-32 w-32 rounded-full bg-[#F7941D]/10 blur-2xl animate-pulse" style={{ animationDelay: "2s" }} />
+      <div
+        className="absolute bottom-10 left-20 h-48 w-48 rounded-full bg-[#4CB848]/15 blur-3xl animate-pulse"
+        style={{ animationDelay: "1s" }}
+      />
+      <div
+        className="absolute top-1/2 left-1/3 h-32 w-32 rounded-full bg-[#F7941D]/10 blur-2xl animate-pulse"
+        style={{ animationDelay: "2s" }}
+      />
 
       <div className="site-container relative">
         <div className="gap-12 lg:grid lg:grid-cols-2 lg:items-center">
@@ -64,7 +85,9 @@ export function Hero() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#4CB848] opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#4CB848]" />
               </span>
-              <span className="font-medium">Saison 2026 &middot; Inscriptions ouvertes</span>
+              <span className="font-medium">
+                Saison 2026 &middot; Inscriptions ouvertes
+              </span>
             </div>
 
             {/* Arabic Tagline */}
@@ -78,8 +101,7 @@ export function Hero() {
 
             {/* Main Heading */}
             <h1 className="text-4xl font-extrabold leading-[1.1] text-white md:text-5xl lg:text-7xl">
-              Explore.{" "}
-              <span className="text-[#4CB848]">Crée.</span>{" "}
+              Explore. <span className="text-[#4CB848]">Crée.</span>{" "}
               <span className="text-[#1E90D4]">Grandis</span>{" "}
               <span className="text-white">avec</span>
               <br className="hidden sm:block" />
@@ -88,8 +110,8 @@ export function Hero() {
 
             {/* Subtitle */}
             <p className="max-w-xl text-base leading-relaxed text-gray-300 md:text-lg lg:text-xl">
-              La Maison des Jeunes Maamoura offre un cadre exceptionnel pour les 
-              jeunes de la région. Découvrez nos 10 clubs et développez vos 
+              La Maison des Jeunes Maamoura offre un cadre exceptionnel pour les
+              jeunes de la région. Découvrez nos 10 clubs et développez vos
               talents dans un environnement stimulant et accueillant.
             </p>
 
@@ -115,16 +137,28 @@ export function Hero() {
 
             {/* Stats Quick View */}
             <div className="flex flex-wrap gap-6 pt-2 md:gap-8 lg:pt-4">
-              <div className={`transition-all duration-700 delay-300 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}>
-                <div className="text-2xl font-bold text-[#1E90D4] md:text-3xl">10</div>
+              <div
+                className={`transition-all duration-700 delay-300 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
+              >
+                <div className="text-2xl font-bold text-[#1E90D4] md:text-3xl">
+                  10
+                </div>
                 <div className="text-sm text-gray-400">Clubs actifs</div>
               </div>
-              <div className={`transition-all duration-700 delay-500 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}>
-                <div className="text-2xl font-bold text-[#4CB848] md:text-3xl">200+</div>
+              <div
+                className={`transition-all duration-700 delay-500 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
+              >
+                <div className="text-2xl font-bold text-[#4CB848] md:text-3xl">
+                  200+
+                </div>
                 <div className="text-sm text-gray-400">Jeunes membres</div>
               </div>
-              <div className={`transition-all duration-700 delay-700 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}>
-                <div className="text-2xl font-bold text-[#F7941D] md:text-3xl">5+</div>
+              <div
+                className={`transition-all duration-700 delay-700 ${isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
+              >
+                <div className="text-2xl font-bold text-[#F7941D] md:text-3xl">
+                  5+
+                </div>
                 <div className="text-sm text-gray-400">Ans d'expérience</div>
               </div>
             </div>
@@ -143,13 +177,25 @@ export function Hero() {
               <div className="absolute left-8 top-8 h-72 w-56 rotate-3 rounded-2xl bg-gradient-to-br from-[#1E90D4] to-[#0a5a8a] p-6 shadow-2xl">
                 <div className="flex h-full flex-col justify-between">
                   <div className="rounded-full bg-white/20 p-3 w-fit">
-                    <svg className="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.548A3 3 0 0013 18h3a3 3 0 002.828-1.548l.548-.548z" />
+                    <svg
+                      className="h-6 w-6 text-white"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.548A3 3 0 0013 18h3a3 3 0 002.828-1.548l.548-.548z"
+                      />
                     </svg>
                   </div>
                   <div>
                     <div className="text-sm text-white/70">Club</div>
-                    <div className="text-xl font-bold text-white">Robotique</div>
+                    <div className="text-xl font-bold text-white">
+                      Robotique
+                    </div>
                   </div>
                 </div>
               </div>
@@ -158,8 +204,18 @@ export function Hero() {
               <div className="absolute left-4 top-48 h-40 w-48 -rotate-2 rounded-2xl bg-gradient-to-br from-[#4CB848] to-[#2d8a2d] p-5 shadow-xl">
                 <div className="flex h-full flex-col justify-between">
                   <div className="rounded-full bg-white/20 p-2 w-fit">
-                    <svg className="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    <svg
+                      className="h-5 w-5 text-white"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                      />
                     </svg>
                   </div>
                   <div>
@@ -172,13 +228,25 @@ export function Hero() {
               <div className="absolute -right-4 top-24 rotate-6 rounded-xl bg-white p-4 shadow-xl">
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F7941D]">
-                    <svg className="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    <svg
+                      className="h-5 w-5 text-white"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
                     </svg>
                   </div>
                   <div>
                     <div className="text-xs text-gray-500">Horaire</div>
-                    <div className="font-semibold text-[#0D2E4E]">Week-end</div>
+                    <div className="font-semibold text-brand-navy">
+                      Week-end
+                    </div>
                   </div>
                 </div>
               </div>
@@ -192,7 +260,13 @@ export function Hero() {
       </div>
 
       {/* Bottom Wave Divider */}
-      <div className="absolute bottom-0 left-0 right-0 h-12 md:h-16 bg-gradient-to-t from-white to-transparent" style={{ clipPath: "polygon(0 100%, 100% 100%, 100% 40%, 95% 60%, 90% 45%, 85% 55%, 80% 50%, 75% 58%, 70% 48%, 65% 55%, 60% 52%, 55% 60%, 50% 45%, 45% 55%, 40% 50%, 35% 58%, 30% 48%, 25% 55%, 20% 52%, 15% 60%, 10% 45%, 5% 60%, 0 40%)" }} />
+      <div
+        className="absolute bottom-0 left-0 right-0 h-12 md:h-16 bg-gradient-to-t from-white to-transparent"
+        style={{
+          clipPath:
+            "polygon(0 100%, 100% 100%, 100% 40%, 95% 60%, 90% 45%, 85% 55%, 80% 50%, 75% 58%, 70% 48%, 65% 55%, 60% 52%, 55% 60%, 50% 45%, 45% 55%, 40% 50%, 35% 58%, 30% 48%, 25% 55%, 20% 52%, 15% 60%, 10% 45%, 5% 60%, 0 40%)",
+        }}
+      />
     </section>
   );
 }

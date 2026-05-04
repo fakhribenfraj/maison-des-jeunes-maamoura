@@ -1,7 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { clubs, getClubColorHex, type Club, type ClubColor } from "@/lib/data/clubs";
+import {
+  clubs,
+  getClubColorHex,
+  type Club,
+  type ClubColor,
+} from "@/lib/data/clubs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -57,19 +62,13 @@ function FeaturedClubCard({ club }: { club: Club }) {
         <div
           className={`flex h-14 w-14 items-center justify-center rounded-xl ${colorMap[club.color]} shadow-lg group-hover:scale-110 transition-transform duration-300`}
         >
-          {IconComponent && (
-            <IconComponent className="h-7 w-7 text-white" />
-          )}
+          {IconComponent && <IconComponent className="h-7 w-7 text-white" />}
         </div>
 
         {/* Name */}
         <div className="pt-2">
-          <h3 className="text-xl font-bold text-[#0D2E4E]">{club.name}</h3>
-          <p
-            lang="ar"
-            dir="rtl"
-            className="text-sm text-muted-foreground mt-1"
-          >
+          <h3 className="text-xl font-bold text-brand-navy">{club.name}</h3>
+          <p lang="ar" dir="rtl" className="text-sm text-muted-foreground mt-1">
             {club.nameAr}
           </p>
         </div>
@@ -104,7 +103,7 @@ function FeaturedClubCard({ club }: { club: Club }) {
 
 export function FeaturedClubs() {
   const featuredClubs = clubs.filter((club) =>
-    featuredClubIds.includes(club.id)
+    featuredClubIds.includes(club.id),
   );
 
   return (
@@ -112,13 +111,17 @@ export function FeaturedClubs() {
       <div className="site-container">
         {/* Header */}
         <div className="mb-10 md:mb-12 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
             Clubs en vedettes
           </h2>
           <p className="mt-3 text-lg text-muted-foreground">
             Decouvrez nos clubs les plus populaires cette saison
           </p>
-          <p lang="ar" dir="rtl" className="mt-1 text-base text-muted-foreground">
+          <p
+            lang="ar"
+            dir="rtl"
+            className="mt-1 text-base text-muted-foreground"
+          >
             اكتشف انديتنا الاكثر شعبية هذا الموسم
           </p>
         </div>
@@ -134,7 +137,7 @@ export function FeaturedClubs() {
         <div className="mt-10 text-center">
           <Button
             asChild
-            className="rounded-full bg-[#0D2E4E] hover:bg-[#0D2E4E]/90"
+            className="rounded-full bg-brand-navy hover:bg-brand-navy/90"
           >
             <Link href="/clubs">
               Voir tous les clubs

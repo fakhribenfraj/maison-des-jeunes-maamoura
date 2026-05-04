@@ -49,10 +49,10 @@ export function AnnouncementBanner() {
       <div className="site-container py-3">
         <Alert
           variant={activeAnnouncement.variant || "default"}
-          className="relative pr-12 bg-gradient-to-r from-[#1E90D4]/10 to-[#0D2E4E]/5 border-[#1E90D4]/30"
+          className="relative pr-12 bg-gradient-to-r from-[#1E90D4]/10 to-brand-navy/5 border-[#1E90D4]/30"
         >
           <Bell className="h-4 w-4 animate-pulse" />
-          <AlertTitle className="font-bold text-[#0D2E4E] pr-6">
+          <AlertTitle className="font-bold text-brand-navy pr-6">
             {activeAnnouncement.title}
           </AlertTitle>
           <AlertDescription className="text-muted-foreground">

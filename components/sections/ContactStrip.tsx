@@ -9,21 +9,21 @@ export function ContactStrip() {
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row lg:gap-8">
           {/* Text Content */}
           <div className="flex flex-col gap-2 text-center md:text-left max-w-xl">
-            <h2 className="text-xl md:text-2xl font-bold text-[#0D2E4E]">
+            <h2 className="text-xl md:text-2xl font-bold text-brand-navy">
               Prêt à rejoindre la communauté ?
             </h2>
-            <p className="text-base text-[#0D2E4E]/80">
+            <p className="text-base text-brand-navy/80">
               Inscrivez-vous maintenant et commencez votre parcours !
             </p>
           </div>
 
           {/* Contact Info */}
           <div className="flex flex-col gap-3 sm:flex-row sm:gap-6 lg:gap-8">
-            <div className="flex items-center gap-2 text-sm text-[#0D2E4E]/80">
+            <div className="flex items-center gap-2 text-sm text-brand-navy/80">
               <Phone className="h-4 w-4 shrink-0 text-[#1E90D4]" />
               <span>96 991 189</span>
             </div>
-            <div className="flex items-center gap-2 text-sm text-[#0D2E4E]/80">
+            <div className="flex items-center gap-2 text-sm text-brand-navy/80">
               <MapPin className="h-4 w-4 shrink-0 text-[#1E90D4]" />
               <span>El Maamoura, Nabeul</span>
             </div>

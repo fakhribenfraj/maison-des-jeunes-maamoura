@@ -2,7 +2,12 @@
 
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
-import { clubs, getClubColorHex, type Club, type ClubColor } from "@/lib/data/clubs";
+import {
+  clubs,
+  getClubColorHex,
+  type Club,
+  type ClubColor,
+} from "@/lib/data/clubs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -57,12 +62,14 @@ function ClubCard({ club }: { club: Club }) {
             <div
               className={`flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-xl ${colorMap[club.color]} shadow-lg`}
             >
-              {IconComponent && <IconComponent className="h-6 w-6 sm:h-7 sm:w-7 text-white" />}
+              {IconComponent && (
+                <IconComponent className="h-6 w-6 sm:h-7 sm:w-7 text-white" />
+              )}
             </div>
 
             {/* Name */}
             <div>
-              <h3 className="text-lg font-bold text-[#0D2E4E]">{club.name}</h3>
+              <h3 className="text-lg font-bold text-brand-navy">{club.name}</h3>
               <p
                 lang="ar"
                 dir="rtl"
@@ -113,7 +120,7 @@ function ClubCard({ club }: { club: Club }) {
       </HoverCardTrigger>
       <HoverCardContent className="w-80">
         <div className="space-y-4">
-          <h4 className="font-bold text-[#0D2E4E] text-lg">{club.name}</h4>
+          <h4 className="font-bold text-brand-navy text-lg">{club.name}</h4>
           <p className="text-sm text-muted-foreground leading-relaxed">
             {club.description}
           </p>
@@ -158,7 +165,7 @@ export function ClubsCarousel() {
         return club.fee !== null;
       case "weekend":
         return club.days.some((d) =>
-          ["Vendredi", "Samedi", "Dimanche"].includes(d)
+          ["Vendredi", "Samedi", "Dimanche"].includes(d),
         );
       default:
         return true;
@@ -177,9 +184,9 @@ export function ClubsCarousel() {
       setCanScrollLeft(scrollContainer.scrollLeft > 0);
       setCanScrollRight(
         scrollContainer.scrollLeft <
-          scrollContainer.scrollWidth - scrollContainer.clientWidth - 10
+          scrollContainer.scrollWidth - scrollContainer.clientWidth - 10,
       );
-      
+
       const cardWidth = 300 + 24;
       const newIndex = Math.round(scrollContainer.scrollLeft / cardWidth);
       setActiveIndex(newIndex);
@@ -195,7 +202,8 @@ export function ClubsCarousel() {
     if (!container) return;
 
     const cardWidth = 300 + 24;
-    const scrollAmount = direction === "left" ? -(cardWidth + 24) : cardWidth + 24;
+    const scrollAmount =
+      direction === "left" ? -(cardWidth + 24) : cardWidth + 24;
 
     container.scrollBy({ left: scrollAmount, behavior: "smooth" });
   };
@@ -222,7 +230,7 @@ export function ClubsCarousel() {
         {/* Header */}
         <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center md:mb-10">
           <div className="space-y-2">
-            <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
               Nos Clubs
             </h2>
             <p className="text-base text-muted-foreground">
@@ -285,7 +293,7 @@ export function ClubsCarousel() {
                 : "opacity-0 pointer-events-none"
             }`}
           >
-            <ChevronLeft className="h-5 w-5 md:h-6 md:w-6 text-[#0D2E4E]" />
+            <ChevronLeft className="h-5 w-5 md:h-6 md:w-6 text-brand-navy" />
           </button>
 
           <button
@@ -297,7 +305,7 @@ export function ClubsCarousel() {
                 : "opacity-0 pointer-events-none"
             }`}
           >
-            <ChevronRight className="h-5 w-5 md:h-6 md:w-6 text-[#0D2E4E]" />
+            <ChevronRight className="h-5 w-5 md:h-6 md:w-6 text-brand-navy" />
           </button>
 
           {/* Scroll Container */}

@@ -15,14 +15,10 @@ export function WhyJoin() {
       <div className="site-container">
         {/* Header */}
         <div className="mb-10 md:mb-12 lg:mb-16 text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0D2E4E]">
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-navy">
             Pourquoi nous rejoindre ?
           </h2>
-          <p
-            lang="ar"
-            dir="rtl"
-            className="mt-3 text-lg text-muted-foreground"
-          >
+          <p lang="ar" dir="rtl" className="mt-3 text-lg text-muted-foreground">
             لماذا الانضمام الينا؟
           </p>
         </div>
@@ -30,10 +26,11 @@ export function WhyJoin() {
         {/* Grid */}
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map((benefit) => {
-            const IconComponent =
-              LucideIcons[iconMap[benefit.icon] as keyof typeof LucideIcons] as React.ComponentType<{
-                className?: string;
-              }>;
+            const IconComponent = LucideIcons[
+              iconMap[benefit.icon] as keyof typeof LucideIcons
+            ] as React.ComponentType<{
+              className?: string;
+            }>;
 
             return (
               <Card
@@ -56,7 +53,7 @@ export function WhyJoin() {
 
                     {/* Content */}
                     <div className="space-y-2">
-                      <h3 className="font-semibold text-[#0D2E4E] text-lg">
+                      <h3 className="font-semibold text-brand-navy text-lg">
                         {benefit.title}
                       </h3>
                       <span

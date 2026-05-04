@@ -81,14 +81,18 @@ export function FAQ() {
         <div className="mb-10 md:mb-12 text-center">
           <div className="inline-flex items-center justify-center gap-2 mb-4">
             <HelpCircle className="h-6 w-6 text-[#1E90D4]" />
-            <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
               Questions frequentes
             </h2>
           </div>
           <p className="mt-3 text-lg text-muted-foreground">
             Tout ce que vous devez savoir avant de'inscrire votre enfant
           </p>
-          <p lang="ar" dir="rtl" className="mt-1 text-base text-muted-foreground">
+          <p
+            lang="ar"
+            dir="rtl"
+            className="mt-1 text-base text-muted-foreground"
+          >
             كل ما تحتاج لمعرفته قبل تسجيل طفلك
           </p>
         </div>
@@ -102,10 +106,14 @@ export function FAQ() {
                 value={item.id}
                 className="rounded-xl border border-gray-200 px-4 data-[state=open]:shadow-lg"
               >
-                <AccordionTrigger className="text-right text-[#0D2E4E] hover:no-underline hover:text-[#1E90D4]">
+                <AccordionTrigger className="text-right text-brand-navy hover:no-underline hover:text-[#1E90D4]">
                   <span className="flex items-center gap-2 text-right">
                     {item.question}
-                    <span lang="ar" dir="rtl" className="text-xs text-muted-foreground ml-2">
+                    <span
+                      lang="ar"
+                      dir="rtl"
+                      className="text-xs text-muted-foreground ml-2"
+                    >
                       ({item.questionAr})
                     </span>
                   </span>
@@ -125,8 +133,11 @@ export function FAQ() {
         <div className="mt-10 text-center">
           <p className="text-muted-foreground">
             Vous avez une autre question ?{" "}
-            <a href="/contact" className="text-[#1E90D4] hover:underline font-medium">
-             Contactez-nous
+            <a
+              href="/contact"
+              className="text-[#1E90D4] hover:underline font-medium"
+            >
+              Contactez-nous
             </a>
           </p>
         </div>

@@ -1,6 +1,14 @@
 "use client";
 
-import { Image as ImageIcon, Users, Palette, Cpu, Dumbbell, Music, Leaf } from "lucide-react";
+import {
+  Image as ImageIcon,
+  Users,
+  Palette,
+  Cpu,
+  Dumbbell,
+  Music,
+  Leaf,
+} from "lucide-react";
 
 export interface GalleryImage {
   id: string;
@@ -140,13 +148,17 @@ export function Gallery() {
       <div className="site-container">
         {/* Header */}
         <div className="mb-8 md:mb-10 text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#0D2E4E]">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-brand-navy">
             Galerie
           </h2>
           <p className="mt-3 text-lg text-muted-foreground">
             Découvrez nos activités en images
           </p>
-          <p lang="ar" dir="rtl" className="mt-1 text-base text-muted-foreground">
+          <p
+            lang="ar"
+            dir="rtl"
+            className="mt-1 text-base text-muted-foreground"
+          >
             اكتشف انشطتنا بالصور
           </p>
         </div>
