@@ -1,6 +1,11 @@
 "use client";
 
-import { weeklySchedule, isClubOpen, getCurrentDayName, getCurrentTimeString } from "@/lib/data/opening-hours";
+import {
+  weeklySchedule,
+  isClubOpen,
+  getCurrentDayName,
+  getCurrentTimeString,
+} from "@/lib/data/opening-hours";
 import { Clock, MapPin, Phone, Calendar } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -23,7 +28,7 @@ export function OpeningHours() {
   const currentDay = getCurrentDayName();
 
   return (
-    <section className="bg-[#0D2E4E] py-12 md:py-16 lg:py-20 text-white">
+    <section className="bg-brand-navy py-12 md:py-16 lg:py-20 text-white">
       <div className="site-container">
         {/* Header */}
         <div className="mb-10 md:mb-12 text-center">
